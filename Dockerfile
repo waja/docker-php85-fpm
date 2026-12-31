@@ -2,7 +2,7 @@
 # requires DOCKER_BUILDKIT=1 set when running docker build
 # checkov:skip=CKV_DOCKER_2: no healthcheck (yet)
 # checkov:skip=CKV_DOCKER_3: no user (yet)
-FROM php:8.5.13-fpm-alpine@sha256:44e6e071a3462296c66f2ccb1f6fa05a4c089c303ecf69fd43ad0169e111c2ad
+FROM php:8.5.14-fpm-alpine@sha256:5773ad51c021843cfb14c27c52b65ac090eb246ff49e46431379dee1b4cefe9c
 
 ARG BUILD_DATE
 ARG BUILD_VERSION
